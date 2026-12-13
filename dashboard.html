@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><title>Dashboard · AUTH/CORE</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&family=Space+Mono&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css">
+<!-- Route guard: runs before the page paints -->
+<script src="js/auth.js"></script>
+<script>Auth.requireAuth();</script>
+</head>
+<body>
+<canvas id="bg"></canvas><div class="vignette"></div>
+<header class="topbar"><a class="brand" href="dashboard.html">AUTH<i>/</i>CORE</a><span class="status">SESSION ACTIVE</span></header>
+<main class="dash">
+  <span class="tag">003 / PROTECTED AREA</span>
+  <h1>Hello, <span id="name">user</span>.</h1>
+  <p class="lead">You are viewing a protected page. It is only reachable with a valid session. Open it directly while logged out and you are sent back to the login page.</p>
+  <div class="grid">
+    <div class="cell"><small>01 / USERNAME</small><b id="d-user"></b><em>Registered identity</em></div>
+    <div class="cell"><small>02 / EMAIL</small><b id="d-email"></b><em>Contact address</em></div>
+    <div class="cell"><small>03 / SESSION</small><b id="d-time"></b><em id="d-left"></em></div>
+  </div>
+  <div class="actions"><button class="btn logout" id="logout">LOGOUT</button></div>
+</main>
+<script src="js/bg.js"></script><script src="js/dashboard.js"></script>
+</body></html>

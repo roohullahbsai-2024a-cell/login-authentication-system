@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><title>Login · AUTH/CORE</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&family=Space+Mono&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<canvas id="bg"></canvas><div class="vignette"></div>
+<header class="topbar"><a class="brand" href="login.html">AUTH<i>/</i>CORE</a><span class="status">SYSTEM ONLINE</span></header>
+<main class="stage">
+ <section class="card">
+  <div class="panel-info">
+    <span class="tag">001 / SECURE ACCESS</span>
+    <h1>Welcome <span>back.</span></h1>
+    <p>Sign in to reach your dashboard. New here? Create an account in under a minute.</p>
+    <a class="ghost" href="register.html">Create account</a>
+  </div>
+  <div class="panel-form">
+    <h2>Login</h2>
+    <div id="alert" class="alert" role="alert"></div>
+    <form id="loginForm" novalidate>
+      <div class="field" id="f-id"><label for="identifier">USERNAME OR EMAIL</label><input id="identifier" type="text" autocomplete="username" placeholder="you@example.com"><div class="msg"></div></div>
+      <div class="field" id="f-pw"><label for="password">PASSWORD</label><input id="password" type="password" autocomplete="current-password" placeholder="Your password"><button type="button" class="toggle" id="tog">SHOW</button><div class="msg"></div></div>
+      <button class="btn" id="submit" type="submit">LOGIN</button>
+    </form>
+    <p class="alt">No account yet? <a href="register.html">Register</a></p>
+  </div>
+ </section>
+</main>
+<script src="js/bg.js"></script><script src="js/auth.js"></script><script src="js/ui.js"></script>
+<script src="js/login.js"></script>
+</body></html>

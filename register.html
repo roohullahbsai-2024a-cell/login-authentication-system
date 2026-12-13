@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><title>Register · AUTH/CORE</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;800&family=Space+Mono&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<canvas id="bg"></canvas><div class="vignette"></div>
+<header class="topbar"><a class="brand" href="login.html">AUTH<i>/</i>CORE</a><span class="status">SYSTEM ONLINE</span></header>
+<main class="stage">
+ <section class="card flip">
+  <div class="panel-info">
+    <span class="tag">002 / NEW ACCOUNT</span>
+    <h1>Join the <span>system.</span></h1>
+    <p>Your password is salted and hashed before it is stored. It is never saved as plain text.</p>
+    <a class="ghost" href="login.html">Sign in instead</a>
+  </div>
+  <div class="panel-form">
+    <h2>Create Account</h2>
+    <div id="alert" class="alert" role="alert"></div>
+    <form id="regForm" novalidate>
+      <div class="field" id="f-user"><label for="username">USERNAME</label><input id="username" type="text" autocomplete="username" placeholder="Choose a username"><div class="msg"></div></div>
+      <div class="field" id="f-email"><label for="email">EMAIL</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com"><div class="msg"></div></div>
+      <div class="field" id="f-pw"><label for="password">PASSWORD</label><input id="password" type="password" autocomplete="new-password" placeholder="Create password"><button type="button" class="toggle" id="tog">SHOW</button><div class="msg"></div></div>
+      <ul class="rules"><li id="r-len">8+ characters</li><li id="r-num">1+ number</li></ul>
+      <button class="btn" id="submit" type="submit">REGISTER</button>
+    </form>
+    <p class="alt">Already a member? <a href="login.html">Login</a></p>
+  </div>
+ </section>
+</main>
+<script src="js/bg.js"></script><script src="js/auth.js"></script><script src="js/ui.js"></script>
+<script src="js/register.js"></script>
+</body></html>
